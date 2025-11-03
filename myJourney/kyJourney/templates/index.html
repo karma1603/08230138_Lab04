@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Learning Journey</title>
+    <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+<body>
+
+<h1>My Learning Journey</h1>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Date</th>
+        <th>Description</th>
+    </tr>
+    {% for entry in journeys %}
+    <tr>
+        <td>{{ entry.title }}</td>
+        <td>{{ entry.date }}</td>
+        <td>{{ entry.description }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="3" style="text-align:center;">No learning entries yet.</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<!-- Admin Proof Section -->
+<h2>Admin Proof</h2>
+<div class="admin-proof">
+    <figure>
+        <img src="{% static 'images/about_me.png' %}" alt="about_me admin proof">
+        <figcaption>About Me Proof</figcaption>
+    </figure>
+    <figure>
+        <img src="{% static 'images/learningjourney.png' %}" alt="learning_entry admin proof">
+        <figcaption>Learning Journey Proof</figcaption>
+    </figure>
+</div>
+
+<a href="{% url 'kyJourney:about' %}">About Me</a>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 My Learning Journey. All rights reserved.</p>
+</footer>
+

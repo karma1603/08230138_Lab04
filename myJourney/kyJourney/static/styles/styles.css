@@ -1,0 +1,240 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+    color: #333;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-align: center;
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Table Styles */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+th {
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: #fff;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Links and Buttons */
+a {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* About Me Section */
+.about-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.about-container:hover {
+    transform: translateY(-5px);
+}
+
+.about-container p, .about-container ul {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Hobbies List */
+.about-container ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.about-container li {
+    padding: 8px 0;
+    position: relative;
+}
+
+.about-container li::before {
+    content: '•';
+    color: #6a11cb;
+    font-weight: bold;
+    display: inline-block;
+    width: 20px;
+}
+
+/* Profile Image */
+.about-container img,
+.profile-pic img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #6a11cb;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-container img:hover,
+.profile-pic img:hover {
+    transform: scale(1.05);
+}
+
+/* Admin Proof Section */
+.admin-proof {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.admin-proof figure {
+    text-align: center;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+.admin-proof figure:hover {
+    transform: translateY(-5px);
+}
+
+.admin-proof img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #eee;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.admin-proof figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    border-top: 1px solid #ccc;
+    font-weight: 500;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* ---------- General Backgrounds for All Pages ---------- */
+
+/* Option 1: Subtle gradient background (modern, minimal) */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color: #333;
+}
+
+/* Option 2: Image-based background */
+body.main-page {
+    background: url('images/main-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff; /* Adjust text color for contrast */
+}
+
+body.about-page {
+    background: url('images/about-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+/* Overlay to make text readable over background */
+body.main-page::before,
+body.about-page::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3); /* Dark overlay for readability */
+    z-index: -1;
+}
+
+/* ---------- Container Cards (to make content readable) ---------- */
+.container, .about-container, table {
+    background-color: rgba(255,255,255,0.95); /* Slight transparency for background effect */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* ---------- Text Color Adjustments for Image Background ---------- */
+body.main-page .about-container p,
+body.main-page .about-container ul,
+body.main-page table,
+body.main-page h1, h2, h3,
+body.about-page .about-container p,
+body.about-page .about-container ul,
+body.about-page table,
+body.about-page h1, h2, h3 {
+    color: #222; /* Dark text on lighter cards */
+}
